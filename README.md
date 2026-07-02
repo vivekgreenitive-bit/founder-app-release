@@ -1,41 +1,73 @@
-# Founder AI App & The 13 Business Frameworks
+# Founder AI & Founder Frameworks Lab
 
-Welcome to the official release repository for the **Founder AI Desktop App**.
+<p align="center">
+  <img src="https://www.founderframeworkslab.com/founder-frameworks-cover.jpg" width="300" alt="Founder Frameworks Cover" style="border-radius: 8px; box-shadow: 0 4px 10px rgba(0,0,0,0.1);" />
+</p>
 
-This repository hosts the compiled macOS and Windows application installers for **[Founder Frameworks Lab](https://www.founderframeworkslab.com)**, the premier methodology for scaling business operations.
+Welcome to the official release repository for the **Founder AI Desktop App**, part of the [Founder Frameworks Lab](https://www.founderframeworkslab.com) ecosystem. 
 
-## 🚀 Download Founder AI
-Founder AI is a private, offline artificial intelligence assistant trained exclusively on the Founder Frameworks playbook. It acts as an elite operational advisor for founders.
+This repository hosts the compiled, production-ready macOS and Windows installers.
 
-**Download the app here:**  
-👉 **[https://www.founderframeworkslab.com/tools/founder-ai](https://www.founderframeworkslab.com/tools/founder-ai)**
+---
+
+## 🚀 What is Founder Frameworks Lab?
+Founder Frameworks Lab is an integrated business operating system consisting of 13 proprietary frameworks that bridge **Strategy, Planning, Operations, and Execution**. It is designed to help founders build scalable business systems, make data-driven decisions, and execute without friction.
+
+The **Founder AI Desktop App** is a private, offline artificial intelligence assistant trained exclusively on this playbook. It acts as an elite operational advisor that lives directly on your computer.
+
+## ✨ Key Features
+- **100% Offline & Private:** Your business questions never leave your computer. 
+- **Framework-Grounded Answers:** Answers are strictly generated using the 13 Founder Frameworks, avoiding generic AI hallucinations.
+- **Cross-Platform:** Native compiled applications for both macOS (Apple Silicon) and Windows.
+- **Zero-Setup Execution:** No complex cloud deployments required. Just download, install, and run.
+
+## 🛠️ Technology Stack
+While the source code is kept private to protect the proprietary frameworks, the desktop application is built using a modern, high-performance AI stack:
+- **UI Framework:** PyQt6 for native, cross-platform desktop interfaces.
+- **AI Core:** Llama.cpp for highly optimized, on-device local LLM inference.
+- **Orchestration:** LangChain for Retrieval-Augmented Generation (RAG) pipelines.
+- **Vector Database:** ChromaDB for local semantic search and knowledge retrieval.
+- **Build System:** PyInstaller & GitHub Actions for automated cross-platform compilation.
+
+## 🏗️ Architecture Overview
+The application utilizes a **Local RAG (Retrieval-Augmented Generation)** architecture:
+1. The proprietary 100,000+ word `FounderFrameworks.txt` playbook is embedded into a local, encrypted vector space via ChromaDB during the build process.
+2. When a user asks a question, the PyQt6 UI sends the query to the local LangChain orchestrator.
+3. LangChain retrieves the most relevant framework contexts from the ChromaDB vector store.
+4. The local LLM (running via Llama.cpp) synthesizes the context and generates a highly specific, operational answer.
+5. All processing occurs locally, utilizing the host machine's CPU/GPU, ensuring absolute data privacy.
+
+## 📦 Deployment Instructions (How to Install)
+Because this repository acts as the distribution hub, "deploying" the application is as simple as downloading it:
+1. Navigate to the **[Releases](https://github.com/vivekgreenitive-bit/founder-app-release/releases)** page on this repository.
+2. Download `FounderAI-macOS.zip` (for Mac) or `FounderAI-Windows.zip` (for Windows).
+3. Unzip the file and run the application. No dependencies required!
+
+*(Alternatively, you can download the application directly from the [official website](https://www.founderframeworkslab.com/tools/founder-ai).)*
 
 ---
 
 ## 🧠 Discover The 13 Frameworks
-The AI is powered by our proprietary 13-framework business operating system. These frameworks bridge strategy, planning, operations, and execution to help you scale confidently.
+The AI is powered by our proprietary 13-framework business operating system. 
 
 ### 📅 Planning Frameworks
-Learn how to define your vision and break it down into daily actionable steps.
-* **[Overall Business Diagnostic (ECG KISS)](https://www.founderframeworkslab.com/frameworks/overall-business-diagnostic-ecg-kiss)**: Define your end goal, identify gaps, and simulate solutions for your overall business.
-* **[Yearly Planning Framework (SLR CAMERAS)](https://www.founderframeworkslab.com/frameworks/yearly-planning-framework-slr-cameras)**: Plan your yearly milestones, allocate resources, and schedule for long-term success.
-* **[Quarterly Planning Framework (MC BEERS)](https://www.founderframeworkslab.com/frameworks/quarterly-planning-framework-mc-beers)**: Break down yearly goals into manageable quarterly tasks and estimate efforts.
-* **[Monthly Planning Strategy (PC PEERS)](https://www.founderframeworkslab.com/frameworks/monthly-planning-strategy-pc-peers)**: Maintain momentum by tracking quarterly milestones month over month.
-* **[Weekly Sprint Planning (PS ERP)](https://www.founderframeworkslab.com/frameworks/weekly-sprint-planning-ps-erp)**: Ensure steady operational progress by translating monthly goals into weekly actionable sprints.
-* **[Daily Standup Protocol (DC ERPRS)](https://www.founderframeworkslab.com/frameworks/daily-standup-planning-dc-erprs)**: Maximize output and minimize distraction with our granular daily task management protocol.
+* **[Overall Business Diagnostic (ECG KISS)](https://www.founderframeworkslab.com/frameworks/overall-business-diagnostic-ecg-kiss)**: Define your end goal and simulate solutions.
+* **[Yearly Planning Framework (SLR CAMERAS)](https://www.founderframeworkslab.com/frameworks/yearly-planning-framework-slr-cameras)**: Plan yearly milestones and allocate resources.
+* **[Quarterly Planning Framework (MC BEERS)](https://www.founderframeworkslab.com/frameworks/quarterly-planning-framework-mc-beers)**: Break down yearly goals into manageable tasks.
+* **[Monthly Planning Strategy (PC PEERS)](https://www.founderframeworkslab.com/frameworks/monthly-planning-strategy-pc-peers)**: Maintain momentum month over month.
+* **[Weekly Sprint Planning (PS ERP)](https://www.founderframeworkslab.com/frameworks/weekly-sprint-planning-ps-erp)**: Translate monthly goals into actionable sprints.
+* **[Daily Standup Protocol (DC ERPRS)](https://www.founderframeworkslab.com/frameworks/daily-standup-planning-dc-erprs)**: Maximize output with daily task management.
 
 ### ⚙️ Operations Frameworks
-Build robust systems that scale beyond the founder's daily input.
-* **[Business System Architecture (OKS REC SME)](https://www.founderframeworkslab.com/frameworks/business-system-architecture-oks-rec-sme)**: Architect robust business systems that allow you to step away from daily operations.
-* **[Business Process Mapping (PFA SAAS SME)](https://www.founderframeworkslab.com/frameworks/business-process-mapping-pfa-saas-sme)**: Streamline your arteries by ensuring every process is efficient, documented, and repeatable.
-* **[Standard Operating Procedure Design (RSS FEED SME)](https://www.founderframeworkslab.com/frameworks/standard-operating-procedure-design-rss-feed-sme)**: Write, store, and enforce SOPs so your team never drops the ball.
+* **[Business System Architecture (OKS REC SME)](https://www.founderframeworkslab.com/frameworks/business-system-architecture-oks-rec-sme)**: Architect robust business systems.
+* **[Business Process Mapping (PFA SAAS SME)](https://www.founderframeworkslab.com/frameworks/business-process-mapping-pfa-saas-sme)**: Streamline your processes.
+* **[Standard Operating Procedure Design (RSS FEED SME)](https://www.founderframeworkslab.com/frameworks/standard-operating-procedure-design-rss-feed-sme)**: Write, store, and enforce SOPs.
 
 ### ⚡ Execution Frameworks
-Overcome procrastination and align teams to deliver actual results.
-* **[Business Execution Strategy (RPM REAP ER)](https://www.founderframeworkslab.com/frameworks/business-execution-strategy-rpm-reap-er)**: The ultimate guide to overcoming team inertia and executing your plans.
-* **[Revenue Generation Framework (RUN DCMS ER)](https://www.founderframeworkslab.com/frameworks/revenue-generation-framework-run-dcms-er)**: Focus entirely on executing revenue-generating activities and plugging leaks in your sales funnel.
-* **[Performance Evaluation Metrics (ERM FABS ER)](https://www.founderframeworkslab.com/frameworks/performance-evaluation-metrics-erm-fabs-er)**: Evaluate the success of your executions and feed data back into your planning loops.
-* **[Crisis Management Protocol (ADMINS ER)](https://www.founderframeworkslab.com/frameworks/crisis-management-protocol-admins-er)**: Mitigate damage and resolve administrative bottlenecks swiftly during emergencies.
+* **[Business Execution Strategy (RPM REAP ER)](https://www.founderframeworkslab.com/frameworks/business-execution-strategy-rpm-reap-er)**: Overcome team inertia and execute plans.
+* **[Revenue Generation Framework (RUN DCMS ER)](https://www.founderframeworkslab.com/frameworks/revenue-generation-framework-run-dcms-er)**: Focus entirely on revenue-generating activities.
+* **[Performance Evaluation Metrics (ERM FABS ER)](https://www.founderframeworkslab.com/frameworks/performance-evaluation-metrics-erm-fabs-er)**: Evaluate the success of your executions.
+* **[Crisis Management Protocol (ADMINS ER)](https://www.founderframeworkslab.com/frameworks/crisis-management-protocol-admins-er)**: Mitigate damage and resolve administrative bottlenecks.
 
 ---
 
@@ -43,4 +75,6 @@ Overcome procrastination and align teams to deliver actual results.
 Want the full breakdown of all 13 frameworks?  
 **[Get the Founder Frameworks Book here.](https://www.founderframeworkslab.com/books/founder-frameworks)**
 
-*Note: The source code for the AI application is kept private to protect the intellectual property of the Founder Frameworks playbook. This repository is strictly for hosting the public binaries.*
+## License
+**All Rights Reserved.** 
+The proprietary frameworks and the desktop application binaries are the intellectual property of Vivek Ananth and Founder Frameworks Lab. Redistribution, reverse-engineering, or commercial resale of the binaries is strictly prohibited.
