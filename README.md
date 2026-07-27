@@ -30,12 +30,21 @@ While the source code is kept private to protect the proprietary frameworks, the
 - **Build System:** PyInstaller & GitHub Actions for automated cross-platform compilation.
 
 ## 🏗️ Architecture Overview
-The application utilizes a **Local RAG (Retrieval-Augmented Generation)** architecture:
-1. The proprietary 100,000+ word `FounderFrameworks.txt` playbook is embedded into a local, encrypted vector space via ChromaDB during the build process.
-2. When a user asks a question, the PyQt6 UI sends the query to the local LangChain orchestrator.
-3. LangChain retrieves the most relevant framework contexts from the ChromaDB vector store.
-4. The local LLM (running via Llama.cpp) synthesizes the context and generates a highly specific, operational answer.
-5. All processing occurs locally, utilizing the host machine's CPU/GPU, ensuring absolute data privacy.
+The application utilizes a **multi-agent pipeline** orchestrating local large language models (LLM) and a RAG search database:
+
+1. **Local RAG Pipeline**: The proprietary `FounderFrameworks_clean.txt` playbook is embedded into a local vector database via ChromaDB.
+2. **Multi-Agent Orchestration Sequence**: When a user submits a challenge, a structured pipeline manages the diagnosis:
+    - **AssessmentAgent**: Analyzes the startup stage, business model, and primary challenge using the company profile and query context.
+    - **FrameworkSelectionAgent**: Selects the single best Founder Framework from the list of 13 proprietary frameworks (or honors manual user selection).
+    - **KnowledgeRetrievalAgent**: Dynamically retrieves matching framework segments from ChromaDB.
+    - **MemoryAgent**: Integrates conversational session history context.
+    - **StrategyAgent**: Formulates core business scenario analysis and Dreamer/Guardian perspective details.
+    - **ExecutionCoachAgent**: Generates priority actions and concrete athlete-stage recommendations.
+    - **ResponseComposer**: Assembles all components into the final layout.
+3. **Deterministic Validator & Retry Logic**: Analyzes the generated advice to verify structural integrity and prevent leaks of agent formatting tags, running a single local retry block if any validation failure is detected.
+4. **Locked 7-Part Output Contract**: Every output is formatted in a strict 7-part sequence for absolute execution clarity:
+    - `Business Scenario` ➔ `Framework Name` ➔ `Applied Sections` ➔ `Priority Action` ➔ `Dreamer` ➔ `Guardian` ➔ `Athlete`.
+5. **Absolute Privacy**: All processing occurs locally via Llama.cpp, ensuring 100% data privacy for your business strategy.
 
 ## 📦 Deployment Instructions (How to Install)
 Because this repository acts as the distribution hub, "deploying" the application is as simple as downloading it:
